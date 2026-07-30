@@ -1,4 +1,8 @@
 # GitPractice
-this is my first gitHub repository.
-Created by janani 
-this branch add form this feature 
+
+Learning Git Day 4
+
+This is my first GitHub repository.
+
+Created by Janani# GitPractice
+
