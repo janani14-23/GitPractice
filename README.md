@@ -6,3 +6,6 @@ This is my first GitHub repository.
 
 Created by Janani# GitPractice
 
+Learning Git Stash
+This is a stash demo.
+Learning Git Day 8
